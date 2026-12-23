@@ -6,65 +6,65 @@
       <description>Последние 10 заметок on НИРБИ ERP — База знаний</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
+    <title>POS (касса)</title>
+    <link>https://nearbyerp.github.io/erp-ba-docs/POS-(%D0%BA%D0%B0%D1%81%D1%81%D0%B0)/</link>
+    <guid>https://nearbyerp.github.io/erp-ba-docs/POS-(%D0%BA%D0%B0%D1%81%D1%81%D0%B0)/</guid>
+    <description><![CDATA[ Обзор стационарного кассового приложения НИРБИ для Windows — работа с залом, кухней, доставкой, маркировкой, ЕГАИС и автономной продажей ]]></description>
+    <pubDate>Wed, 23 Dec 2026 09:58:03 GMT</pubDate>
+  </item><item>
+    <title>Запуск кассы на точке</title>
+    <link>https://nearbyerp.github.io/erp-ba-docs/POS-(%D0%BA%D0%B0%D1%81%D1%81%D0%B0)/%D0%97%D0%B0%D0%BF%D1%83%D1%81%D0%BA-%D0%BA%D0%B0%D1%81%D1%81%D1%8B-%D0%BD%D0%B0-%D1%82%D0%BE%D1%87%D0%BA%D0%B5</link>
+    <guid>https://nearbyerp.github.io/erp-ba-docs/POS-(%D0%BA%D0%B0%D1%81%D1%81%D0%B0)/%D0%97%D0%B0%D0%BF%D1%83%D1%81%D0%BA-%D0%BA%D0%B0%D1%81%D1%81%D1%8B-%D0%BD%D0%B0-%D1%82%D0%BE%D1%87%D0%BA%D0%B5</guid>
+    <description><![CDATA[ Пошаговый чек-лист ввода стационарной кассы НИРБИ на Windows в работу — от подготовки оборудования до контрольной продажи и Z-отчёта ]]></description>
+    <pubDate>Wed, 23 Dec 2026 09:58:03 GMT</pubDate>
+  </item><item>
+    <title>Маркировка, ЕГАИС и работа без интернета</title>
+    <link>https://nearbyerp.github.io/erp-ba-docs/POS-(%D0%BA%D0%B0%D1%81%D1%81%D0%B0)/%D0%9C%D0%B0%D1%80%D0%BA%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0,-%D0%95%D0%93%D0%90%D0%98%D0%A1-%D0%B8-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D0%B1%D0%B5%D0%B7-%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B5%D1%82%D0%B0</link>
+    <guid>https://nearbyerp.github.io/erp-ba-docs/POS-(%D0%BA%D0%B0%D1%81%D1%81%D0%B0)/%D0%9C%D0%B0%D1%80%D0%BA%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0,-%D0%95%D0%93%D0%90%D0%98%D0%A1-%D0%B8-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D0%B1%D0%B5%D0%B7-%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B5%D1%82%D0%B0</guid>
+    <description><![CDATA[ Как на Windows POS устроены розничная маркировка «Честный знак» с ПМСР, режим общепита HoReCa, продажа алкоголя ЕГАИС и автономная работа при обрыве связи ]]></description>
+    <pubDate>Wed, 23 Dec 2026 09:58:03 GMT</pubDate>
+  </item><item>
+    <title>Обязанности владельца кассы</title>
+    <link>https://nearbyerp.github.io/erp-ba-docs/POS-(%D0%BA%D0%B0%D1%81%D1%81%D0%B0)/%D0%9E%D0%B1%D1%8F%D0%B7%D0%B0%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%B2%D0%BB%D0%B0%D0%B4%D0%B5%D0%BB%D1%8C%D1%86%D0%B0-%D0%BA%D0%B0%D1%81%D1%81%D1%8B</link>
+    <guid>https://nearbyerp.github.io/erp-ba-docs/POS-(%D0%BA%D0%B0%D1%81%D1%81%D0%B0)/%D0%9E%D0%B1%D1%8F%D0%B7%D0%B0%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%B2%D0%BB%D0%B0%D0%B4%D0%B5%D0%BB%D1%8C%D1%86%D0%B0-%D0%BA%D0%B0%D1%81%D1%81%D1%8B</guid>
+    <description><![CDATA[ Разделение ответственности при эксплуатации Windows POS — регистрация АТОЛ, НДС, ФН и ФФД 1.2, правило 30 дней ОФД, смена 24 часа и кассовая дисциплина ]]></description>
+    <pubDate>Wed, 23 Dec 2026 09:58:03 GMT</pubDate>
+  </item><item>
+    <title>Работа на кассе</title>
+    <link>https://nearbyerp.github.io/erp-ba-docs/POS-(%D0%BA%D0%B0%D1%81%D1%81%D0%B0)/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D0%BD%D0%B0-%D0%BA%D0%B0%D1%81%D1%81%D0%B5</link>
+    <guid>https://nearbyerp.github.io/erp-ba-docs/POS-(%D0%BA%D0%B0%D1%81%D1%81%D0%B0)/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D0%BD%D0%B0-%D0%BA%D0%B0%D1%81%D1%81%D0%B5</guid>
+    <description><![CDATA[ Пошаговая инструкция для кассира и официанта на Windows POS — вход, смена, продажа, зал, агрегаторы, оплата, возвраты и закрытие смены ]]></description>
+    <pubDate>Wed, 23 Dec 2026 09:58:03 GMT</pubDate>
+  </item><item>
+    <title>Сбои кассы — что делать</title>
+    <link>https://nearbyerp.github.io/erp-ba-docs/POS-(%D0%BA%D0%B0%D1%81%D1%81%D0%B0)/%D0%A1%D0%B1%D0%BE%D0%B8-%D0%BA%D0%B0%D1%81%D1%81%D1%8B-%E2%80%94-%D1%87%D1%82%D0%BE-%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C</link>
+    <guid>https://nearbyerp.github.io/erp-ba-docs/POS-(%D0%BA%D0%B0%D1%81%D1%81%D0%B0)/%D0%A1%D0%B1%D0%BE%D0%B8-%D0%BA%D0%B0%D1%81%D1%81%D1%8B-%E2%80%94-%D1%87%D1%82%D0%BE-%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C</guid>
+    <description><![CDATA[ Справочник типовых сбоев стационарной кассы НИРБИ на Windows — что видит кассир, что это значит и как действовать до звонка в поддержку ]]></description>
+    <pubDate>Wed, 23 Dec 2026 09:58:03 GMT</pubDate>
+  </item><item>
+    <title>Термины кассы</title>
+    <link>https://nearbyerp.github.io/erp-ba-docs/POS-(%D0%BA%D0%B0%D1%81%D1%81%D0%B0)/%D0%A2%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D1%8B-%D0%BA%D0%B0%D1%81%D1%81%D1%8B</link>
+    <guid>https://nearbyerp.github.io/erp-ba-docs/POS-(%D0%BA%D0%B0%D1%81%D1%81%D0%B0)/%D0%A2%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D1%8B-%D0%BA%D0%B0%D1%81%D1%81%D1%8B</guid>
+    <description><![CDATA[ Словарь терминов стационарной кассы НИРБИ на Windows — оборудование, фискализация, эквайринг, смены, маркировка и ЕГАИС простым языком ]]></description>
+    <pubDate>Wed, 23 Dec 2026 09:58:03 GMT</pubDate>
+  </item><item>
+    <title>Чего POS не умеет</title>
+    <link>https://nearbyerp.github.io/erp-ba-docs/POS-(%D0%BA%D0%B0%D1%81%D1%81%D0%B0)/%D0%A7%D0%B5%D0%B3%D0%BE-POS-%D0%BD%D0%B5-%D1%83%D0%BC%D0%B5%D0%B5%D1%82</link>
+    <guid>https://nearbyerp.github.io/erp-ba-docs/POS-(%D0%BA%D0%B0%D1%81%D1%81%D0%B0)/%D0%A7%D0%B5%D0%B3%D0%BE-POS-%D0%BD%D0%B5-%D1%83%D0%BC%D0%B5%D0%B5%D1%82</guid>
+    <description><![CDATA[ Полный список ограничений стационарной кассы НИРБИ на Windows — какие операции недоступны и как закрыть каждую задачу ]]></description>
+    <pubDate>Wed, 23 Dec 2026 09:58:03 GMT</pubDate>
+  </item><item>
+    <title>Что умеет POS</title>
+    <link>https://nearbyerp.github.io/erp-ba-docs/POS-(%D0%BA%D0%B0%D1%81%D1%81%D0%B0)/%D0%A7%D1%82%D0%BE-%D1%83%D0%BC%D0%B5%D0%B5%D1%82-POS</link>
+    <guid>https://nearbyerp.github.io/erp-ba-docs/POS-(%D0%BA%D0%B0%D1%81%D1%81%D0%B0)/%D0%A7%D1%82%D0%BE-%D1%83%D0%BC%D0%B5%D0%B5%D1%82-POS</guid>
+    <description><![CDATA[ Полный перечень возможностей стационарной кассы НИРБИ на Windows — смены, продажи, зал, кухня, агрегаторы, лояльность, оплата, возвраты и склад ]]></description>
+    <pubDate>Wed, 23 Dec 2026 09:58:03 GMT</pubDate>
+  </item><item>
     <title>НИРБИ ERP — База знаний</title>
     <link>https://nearbyerp.github.io/erp-ba-docs/</link>
     <guid>https://nearbyerp.github.io/erp-ba-docs/</guid>
     <description><![CDATA[ База знаний платформы НИРБИ ERP для бизнес-анализа — продукты, домены, интеграции. ]]></description>
-    <pubDate>Thu, 20 Aug 2026 18:38:13 GMT</pubDate>
-  </item><item>
-    <title>POS Bridge</title>
-    <link>https://nearbyerp.github.io/erp-ba-docs/%D0%98%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8/POS-Bridge</link>
-    <guid>https://nearbyerp.github.io/erp-ba-docs/%D0%98%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8/POS-Bridge</guid>
-    <description><![CDATA[ On-premise драйвер на кассовой машине — единый «переводчик» между POS Desktop и платёжно-фискальным железом (АТОЛ, P8 Bio, PayKeeper). ]]></description>
-    <pubDate>Thu, 20 Aug 2026 18:38:13 GMT</pubDate>
-  </item><item>
-    <title>Агрегаторы доставки</title>
-    <link>https://nearbyerp.github.io/erp-ba-docs/%D0%98%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8/%D0%90%D0%B3%D1%80%D0%B5%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D1%8B-%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B8</link>
-    <guid>https://nearbyerp.github.io/erp-ba-docs/%D0%98%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8/%D0%90%D0%B3%D1%80%D0%B5%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D1%8B-%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B8</guid>
-    <description><![CDATA[ Платформа отдаёт меню внешним сервисам доставки и синхронизирует стоп-листы — то, что закончилось, автоматически снимается с продажи у агрегатора. ]]></description>
-    <pubDate>Thu, 20 Aug 2026 18:38:13 GMT</pubDate>
-  </item><item>
-    <title>Касса 3 в 1</title>
-    <link>https://nearbyerp.github.io/erp-ba-docs/%D0%9A%D0%B0%D1%81%D1%81%D0%B0-3-%D0%B2-1/</link>
-    <guid>https://nearbyerp.github.io/erp-ba-docs/%D0%9A%D0%B0%D1%81%D1%81%D0%B0-3-%D0%B2-1/</guid>
-    <description><![CDATA[ Обзор смарт-терминала, в котором кассовая программа, фискальная часть с накопителем и банковский терминал работают в одном корпусе ]]></description>
-    <pubDate>Thu, 20 Aug 2026 18:38:13 GMT</pubDate>
-  </item><item>
-    <title>Если что-то пошло не так</title>
-    <link>https://nearbyerp.github.io/erp-ba-docs/%D0%9A%D0%B0%D1%81%D1%81%D0%B0-3-%D0%B2-1/%D0%95%D1%81%D0%BB%D0%B8-%D1%87%D1%82%D0%BE-%D1%82%D0%BE-%D0%BF%D0%BE%D1%88%D0%BB%D0%BE-%D0%BD%D0%B5-%D1%82%D0%B0%D0%BA</link>
-    <guid>https://nearbyerp.github.io/erp-ba-docs/%D0%9A%D0%B0%D1%81%D1%81%D0%B0-3-%D0%B2-1/%D0%95%D1%81%D0%BB%D0%B8-%D1%87%D1%82%D0%BE-%D1%82%D0%BE-%D0%BF%D0%BE%D1%88%D0%BB%D0%BE-%D0%BD%D0%B5-%D1%82%D0%B0%D0%BA</guid>
-    <description><![CDATA[ Справочник типовых сбоев кассы 3 в 1 — что видит кассир, что это значит и что делать до звонка в поддержку ]]></description>
-    <pubDate>Thu, 20 Aug 2026 18:38:13 GMT</pubDate>
-  </item><item>
-    <title>Запуск точки</title>
-    <link>https://nearbyerp.github.io/erp-ba-docs/%D0%9A%D0%B0%D1%81%D1%81%D0%B0-3-%D0%B2-1/%D0%97%D0%B0%D0%BF%D1%83%D1%81%D0%BA-%D1%82%D0%BE%D1%87%D0%BA%D0%B8</link>
-    <guid>https://nearbyerp.github.io/erp-ba-docs/%D0%9A%D0%B0%D1%81%D1%81%D0%B0-3-%D0%B2-1/%D0%97%D0%B0%D0%BF%D1%83%D1%81%D0%BA-%D1%82%D0%BE%D1%87%D0%BA%D0%B8</guid>
-    <description><![CDATA[ Пошаговый чек-лист ввода кассы 3 в 1 в работу — от коробки до первого чека ]]></description>
-    <pubDate>Thu, 20 Aug 2026 18:38:13 GMT</pubDate>
-  </item><item>
-    <title>Обязанности владельца</title>
-    <link>https://nearbyerp.github.io/erp-ba-docs/%D0%9A%D0%B0%D1%81%D1%81%D0%B0-3-%D0%B2-1/%D0%9E%D0%B1%D1%8F%D0%B7%D0%B0%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%B2%D0%BB%D0%B0%D0%B4%D0%B5%D0%BB%D1%8C%D1%86%D0%B0</link>
-    <guid>https://nearbyerp.github.io/erp-ba-docs/%D0%9A%D0%B0%D1%81%D1%81%D0%B0-3-%D0%B2-1/%D0%9E%D0%B1%D1%8F%D0%B7%D0%B0%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%B2%D0%BB%D0%B0%D0%B4%D0%B5%D0%BB%D1%8C%D1%86%D0%B0</guid>
-    <description><![CDATA[ Что при работе кассы 3 в 1 остаётся на стороне владельца точки — регистрация в налоговой, договор с оператором фискальных данных, замена фискального накопителя и кассовая дисциплина ]]></description>
-    <pubDate>Thu, 20 Aug 2026 18:38:13 GMT</pubDate>
-  </item><item>
-    <title>Работа кассира</title>
-    <link>https://nearbyerp.github.io/erp-ba-docs/%D0%9A%D0%B0%D1%81%D1%81%D0%B0-3-%D0%B2-1/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D0%BA%D0%B0%D1%81%D1%81%D0%B8%D1%80%D0%B0</link>
-    <guid>https://nearbyerp.github.io/erp-ba-docs/%D0%9A%D0%B0%D1%81%D1%81%D0%B0-3-%D0%B2-1/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D0%BA%D0%B0%D1%81%D1%81%D0%B8%D1%80%D0%B0</guid>
-    <description><![CDATA[ Пошаговые инструкции для кассира на кассе 3 в 1 — вход, смена, продажа, оплата, возврат и закрытие смены ]]></description>
-    <pubDate>Thu, 20 Aug 2026 18:38:13 GMT</pubDate>
-  </item><item>
-    <title>Термины</title>
-    <link>https://nearbyerp.github.io/erp-ba-docs/%D0%9A%D0%B0%D1%81%D1%81%D0%B0-3-%D0%B2-1/%D0%A2%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D1%8B</link>
-    <guid>https://nearbyerp.github.io/erp-ba-docs/%D0%9A%D0%B0%D1%81%D1%81%D0%B0-3-%D0%B2-1/%D0%A2%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D1%8B</guid>
-    <description><![CDATA[ Словарь кассовых, фискальных и банковских слов, которые встречаются на экранах кассы 3 в 1 и в напечатанных документах ]]></description>
-    <pubDate>Thu, 20 Aug 2026 18:38:13 GMT</pubDate>
-  </item><item>
-    <title>Чего касса не умеет</title>
-    <link>https://nearbyerp.github.io/erp-ba-docs/%D0%9A%D0%B0%D1%81%D1%81%D0%B0-3-%D0%B2-1/%D0%A7%D0%B5%D0%B3%D0%BE-%D0%BA%D0%B0%D1%81%D1%81%D0%B0-%D0%BD%D0%B5-%D1%83%D0%BC%D0%B5%D0%B5%D1%82</link>
-    <guid>https://nearbyerp.github.io/erp-ba-docs/%D0%9A%D0%B0%D1%81%D1%81%D0%B0-3-%D0%B2-1/%D0%A7%D0%B5%D0%B3%D0%BE-%D0%BA%D0%B0%D1%81%D1%81%D0%B0-%D0%BD%D0%B5-%D1%83%D0%BC%D0%B5%D0%B5%D1%82</guid>
-    <description><![CDATA[ Границы применимости кассы 3 в 1 — какие операции на ней не оформляются и где выполнить каждую из них вместо этого ]]></description>
-    <pubDate>Thu, 20 Aug 2026 18:38:13 GMT</pubDate>
+    <pubDate>Wed, 23 Dec 2026 09:58:03 GMT</pubDate>
   </item>
     </channel>
   </rss>
